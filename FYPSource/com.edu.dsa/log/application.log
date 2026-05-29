@@ -1,0 +1,154 @@
+INFO   [15:51:03.982] [main] o.e.j.u.log -  Logging initialized @2581ms to org.eclipse.jetty.util.log.Slf4jLog 
+INFO   [15:51:04.267] [main] i.d.s.DefaultServerFactory -  Registering jersey handler with root path prefix: / 
+INFO   [15:51:04.283] [main] i.d.s.DefaultServerFactory -  Registering admin handler with root path prefix: / 
+INFO   [15:51:04.283] [main] i.d.a.AssetsBundle -  Registering AssetBundle with name: assets for path /assets/* 
+INFO   [15:51:04.352] [main] i.d.a.AssetsBundle -  Registering AssetBundle with name: swagger-assets for path /swagger-static/* 
+INFO   [15:51:04.514] [main] o.r.Reflections -  Reflections took 116 ms to scan 1 urls, producing 42 keys and 47 values  
+INFO   [16:02:48.169] [main] o.e.j.u.log -  Logging initialized @2387ms to org.eclipse.jetty.util.log.Slf4jLog 
+INFO   [16:02:48.285] [main] i.d.s.DefaultServerFactory -  Registering jersey handler with root path prefix: / 
+INFO   [16:02:48.287] [main] i.d.s.DefaultServerFactory -  Registering admin handler with root path prefix: / 
+INFO   [16:02:48.287] [main] i.d.a.AssetsBundle -  Registering AssetBundle with name: assets for path /assets/* 
+INFO   [16:02:48.335] [main] i.d.a.AssetsBundle -  Registering AssetBundle with name: swagger-assets for path /swagger-static/* 
+INFO   [16:02:48.423] [main] o.r.Reflections -  Reflections took 62 ms to scan 1 urls, producing 42 keys and 47 values  
+INFO   [16:03:14.074] [main] i.d.s.DefaultServerFactory -  Registering jersey handler with root path prefix: / 
+INFO   [16:03:14.074] [main] i.d.s.DefaultServerFactory -  Registering admin handler with root path prefix: / 
+INFO   [16:03:14.078] [main] i.d.s.ServerFactory -  Starting DSA 
+INFO   [16:03:14.224] [main] o.e.j.s.SetUIDListener -  Opened application@44930a{HTTP/1.1,[http/1.1]}{0.0.0.0:18998} 
+INFO   [16:03:14.225] [main] o.e.j.s.SetUIDListener -  Opened admin@1f23203{HTTP/1.1,[http/1.1]}{0.0.0.0:18999} 
+INFO   [16:03:14.227] [main] o.e.j.s.Server -  jetty-9.4.2.v20170220 
+INFO   [16:03:15.243] [main] i.d.j.DropwizardResourceConfig -  The following paths were found for the configured resources:
+
+    GET     /swagger (io.federecio.dropwizard.swagger.SwaggerResource)
+    GET     /swagger.{type:json|yaml} (io.swagger.jaxrs.listing.ApiListingResource)
+    POST    /v1/document (com.edu.dsa.resources.DSAResource)
+    POST    /v1/document/authorize (com.edu.dsa.resources.DSAResource)
+    POST    /v1/document/authzz (com.edu.dsa.resources.DSAResource)
+    GET     /v1/download/{did} (com.edu.dsa.resources.DSAResource)
+    OPTIONS /v1/download/{did} (com.edu.dsa.resources.DSAResource)
+    GET     /v1/find/{owner} (com.edu.dsa.resources.DSAResource)
+    GET     /v1/finddb/{owner} (com.edu.dsa.resources.DSAResource)
+    GET     /v1/owner (com.edu.dsa.resources.DSAResource)
+    GET     /v1/reci (com.edu.dsa.resources.DSAResource)
+    DELETE  /v1/{did} (com.edu.dsa.resources.DSAResource)
+    GET     /v1/{did} (com.edu.dsa.resources.DSAResource)
+ 
+INFO   [16:03:15.245] [main] o.e.j.s.h.ContextHandler -  Started i.d.j.MutableServletContextHandler@8c92fc{/,null,AVAILABLE} 
+INFO   [16:03:15.253] [main] i.d.s.AdminEnvironment -  tasks = 
+
+    POST    /tasks/log-level (io.dropwizard.servlets.tasks.LogConfigurationTask)
+    POST    /tasks/gc (io.dropwizard.servlets.tasks.GarbageCollectionTask)
+ 
+WARN   [16:03:15.253] [main] i.d.s.AdminEnvironment -  
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!    THIS APPLICATION HAS NO HEALTHCHECKS. THIS MEANS YOU WILL NEVER KNOW      !
+!     IF IT DIES IN PRODUCTION, WHICH MEANS YOU WILL NEVER KNOW IF YOU'RE      !
+!    LETTING YOUR USERS DOWN. YOU SHOULD ADD A HEALTHCHECK FOR EACH OF YOUR    !
+!         APPLICATION'S DEPENDENCIES WHICH FULLY (BUT LIGHTLY) TESTS IT.       !
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+INFO   [16:03:15.261] [main] o.e.j.s.h.ContextHandler -  Started i.d.j.MutableServletContextHandler@51ec2e{/,null,AVAILABLE} 
+INFO   [16:03:15.279] [main] o.e.j.s.AbstractConnector -  Started application@44930a{HTTP/1.1,[http/1.1]}{0.0.0.0:18998} 
+INFO   [16:03:15.280] [main] o.e.j.s.AbstractConnector -  Started admin@1f23203{HTTP/1.1,[http/1.1]}{0.0.0.0:18999} 
+INFO   [16:03:15.281] [main] o.e.j.s.Server -  Started @29501ms 
+INFO   [16:06:37.867] [dw-39 - GET /swagger.json] o.r.Reflections -  Reflections took 22 ms to scan 1 urls, producing 42 keys and 47 values  
+INFO   [17:10:50.216] [main] o.e.j.u.log -  Logging initialized @2228ms to org.eclipse.jetty.util.log.Slf4jLog 
+INFO   [17:10:50.369] [main] i.d.s.DefaultServerFactory -  Registering jersey handler with root path prefix: / 
+INFO   [17:10:50.369] [main] i.d.s.DefaultServerFactory -  Registering admin handler with root path prefix: / 
+INFO   [17:10:50.369] [main] i.d.a.AssetsBundle -  Registering AssetBundle with name: assets for path /assets/* 
+INFO   [17:10:50.432] [main] i.d.a.AssetsBundle -  Registering AssetBundle with name: swagger-assets for path /swagger-static/* 
+INFO   [17:10:50.554] [main] o.r.Reflections -  Reflections took 85 ms to scan 1 urls, producing 42 keys and 47 values  
+INFO   [17:11:29.071] [main] o.e.j.u.log -  Logging initialized @2197ms to org.eclipse.jetty.util.log.Slf4jLog 
+INFO   [17:11:29.202] [main] i.d.s.DefaultServerFactory -  Registering jersey handler with root path prefix: / 
+INFO   [17:11:29.202] [main] i.d.s.DefaultServerFactory -  Registering admin handler with root path prefix: / 
+INFO   [17:11:29.202] [main] i.d.a.AssetsBundle -  Registering AssetBundle with name: assets for path /assets/* 
+INFO   [17:11:29.256] [main] i.d.a.AssetsBundle -  Registering AssetBundle with name: swagger-assets for path /swagger-static/* 
+INFO   [17:11:29.334] [main] o.r.Reflections -  Reflections took 63 ms to scan 1 urls, producing 42 keys and 47 values  
+INFO   [17:11:45.273] [main] i.d.s.DefaultServerFactory -  Registering jersey handler with root path prefix: / 
+INFO   [17:11:45.273] [main] i.d.s.DefaultServerFactory -  Registering admin handler with root path prefix: / 
+INFO   [17:11:45.282] [main] i.d.s.ServerFactory -  Starting DSA 
+INFO   [17:11:45.460] [main] o.e.j.s.SetUIDListener -  Opened application@44930a{HTTP/1.1,[http/1.1]}{0.0.0.0:18998} 
+INFO   [17:11:45.460] [main] o.e.j.s.SetUIDListener -  Opened admin@1f23203{HTTP/1.1,[http/1.1]}{0.0.0.0:18999} 
+INFO   [17:11:45.460] [main] o.e.j.s.Server -  jetty-9.4.2.v20170220 
+INFO   [17:11:46.716] [main] i.d.j.DropwizardResourceConfig -  The following paths were found for the configured resources:
+
+    GET     /swagger (io.federecio.dropwizard.swagger.SwaggerResource)
+    GET     /swagger.{type:json|yaml} (io.swagger.jaxrs.listing.ApiListingResource)
+    POST    /v1/document (com.edu.dsa.resources.DSAResource)
+    POST    /v1/document/authorize (com.edu.dsa.resources.DSAResource)
+    POST    /v1/document/authzz (com.edu.dsa.resources.DSAResource)
+    GET     /v1/download/{did} (com.edu.dsa.resources.DSAResource)
+    OPTIONS /v1/download/{did} (com.edu.dsa.resources.DSAResource)
+    GET     /v1/find/{owner} (com.edu.dsa.resources.DSAResource)
+    GET     /v1/finddb/{owner} (com.edu.dsa.resources.DSAResource)
+    GET     /v1/owner (com.edu.dsa.resources.DSAResource)
+    GET     /v1/reci (com.edu.dsa.resources.DSAResource)
+    DELETE  /v1/{did} (com.edu.dsa.resources.DSAResource)
+    GET     /v1/{did} (com.edu.dsa.resources.DSAResource)
+ 
+INFO   [17:11:46.721] [main] o.e.j.s.h.ContextHandler -  Started i.d.j.MutableServletContextHandler@8c92fc{/,null,AVAILABLE} 
+INFO   [17:11:46.722] [main] i.d.s.AdminEnvironment -  tasks = 
+
+    POST    /tasks/log-level (io.dropwizard.servlets.tasks.LogConfigurationTask)
+    POST    /tasks/gc (io.dropwizard.servlets.tasks.GarbageCollectionTask)
+ 
+WARN   [17:11:46.722] [main] i.d.s.AdminEnvironment -  
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!    THIS APPLICATION HAS NO HEALTHCHECKS. THIS MEANS YOU WILL NEVER KNOW      !
+!     IF IT DIES IN PRODUCTION, WHICH MEANS YOU WILL NEVER KNOW IF YOU'RE      !
+!    LETTING YOUR USERS DOWN. YOU SHOULD ADD A HEALTHCHECK FOR EACH OF YOUR    !
+!         APPLICATION'S DEPENDENCIES WHICH FULLY (BUT LIGHTLY) TESTS IT.       !
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+INFO   [17:11:46.737] [main] o.e.j.s.h.ContextHandler -  Started i.d.j.MutableServletContextHandler@51ec2e{/,null,AVAILABLE} 
+INFO   [17:11:46.753] [main] o.e.j.s.AbstractConnector -  Started application@44930a{HTTP/1.1,[http/1.1]}{0.0.0.0:18998} 
+INFO   [17:11:46.753] [main] o.e.j.s.AbstractConnector -  Started admin@1f23203{HTTP/1.1,[http/1.1]}{0.0.0.0:18999} 
+INFO   [17:11:46.753] [main] o.e.j.s.Server -  Started @19877ms 
+INFO   [23:49:49.815] [main] o.e.j.u.log -  Logging initialized @3015ms to org.eclipse.jetty.util.log.Slf4jLog 
+INFO   [23:49:49.931] [main] i.d.s.DefaultServerFactory -  Registering jersey handler with root path prefix: / 
+INFO   [23:49:49.931] [main] i.d.s.DefaultServerFactory -  Registering admin handler with root path prefix: / 
+INFO   [23:49:49.931] [main] i.d.a.AssetsBundle -  Registering AssetBundle with name: assets for path /assets/* 
+INFO   [23:49:49.978] [main] i.d.a.AssetsBundle -  Registering AssetBundle with name: swagger-assets for path /swagger-static/* 
+INFO   [23:49:50.116] [main] o.r.Reflections -  Reflections took 95 ms to scan 1 urls, producing 42 keys and 47 values  
+INFO   [23:49:58.944] [main] i.d.s.DefaultServerFactory -  Registering jersey handler with root path prefix: / 
+INFO   [23:49:58.944] [main] i.d.s.DefaultServerFactory -  Registering admin handler with root path prefix: / 
+INFO   [23:49:58.955] [main] i.d.s.ServerFactory -  Starting DSA 
+INFO   [23:49:59.102] [main] o.e.j.s.SetUIDListener -  Opened application@44930a{HTTP/1.1,[http/1.1]}{0.0.0.0:18998} 
+INFO   [23:49:59.102] [main] o.e.j.s.SetUIDListener -  Opened admin@1f23203{HTTP/1.1,[http/1.1]}{0.0.0.0:18999} 
+INFO   [23:49:59.102] [main] o.e.j.s.Server -  jetty-9.4.2.v20170220 
+INFO   [23:50:00.442] [main] i.d.j.DropwizardResourceConfig -  The following paths were found for the configured resources:
+
+    GET     /swagger (io.federecio.dropwizard.swagger.SwaggerResource)
+    GET     /swagger.{type:json|yaml} (io.swagger.jaxrs.listing.ApiListingResource)
+    POST    /v1/document (com.edu.dsa.resources.DSAResource)
+    POST    /v1/document/authorize (com.edu.dsa.resources.DSAResource)
+    POST    /v1/document/authzz (com.edu.dsa.resources.DSAResource)
+    GET     /v1/download/{did} (com.edu.dsa.resources.DSAResource)
+    OPTIONS /v1/download/{did} (com.edu.dsa.resources.DSAResource)
+    GET     /v1/find/{owner} (com.edu.dsa.resources.DSAResource)
+    GET     /v1/finddb/{owner} (com.edu.dsa.resources.DSAResource)
+    GET     /v1/owner (com.edu.dsa.resources.DSAResource)
+    GET     /v1/reci (com.edu.dsa.resources.DSAResource)
+    DELETE  /v1/{did} (com.edu.dsa.resources.DSAResource)
+    GET     /v1/{did} (com.edu.dsa.resources.DSAResource)
+ 
+INFO   [23:50:00.451] [main] o.e.j.s.h.ContextHandler -  Started i.d.j.MutableServletContextHandler@8c92fc{/,null,AVAILABLE} 
+INFO   [23:50:00.452] [main] i.d.s.AdminEnvironment -  tasks = 
+
+    POST    /tasks/log-level (io.dropwizard.servlets.tasks.LogConfigurationTask)
+    POST    /tasks/gc (io.dropwizard.servlets.tasks.GarbageCollectionTask)
+ 
+WARN   [23:50:00.452] [main] i.d.s.AdminEnvironment -  
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!    THIS APPLICATION HAS NO HEALTHCHECKS. THIS MEANS YOU WILL NEVER KNOW      !
+!     IF IT DIES IN PRODUCTION, WHICH MEANS YOU WILL NEVER KNOW IF YOU'RE      !
+!    LETTING YOUR USERS DOWN. YOU SHOULD ADD A HEALTHCHECK FOR EACH OF YOUR    !
+!         APPLICATION'S DEPENDENCIES WHICH FULLY (BUT LIGHTLY) TESTS IT.       !
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+INFO   [23:50:00.468] [main] o.e.j.s.h.ContextHandler -  Started i.d.j.MutableServletContextHandler@51ec2e{/,null,AVAILABLE} 
+INFO   [23:50:00.483] [main] o.e.j.s.AbstractConnector -  Started application@44930a{HTTP/1.1,[http/1.1]}{0.0.0.0:18998} 
+INFO   [23:50:00.483] [main] o.e.j.s.AbstractConnector -  Started admin@1f23203{HTTP/1.1,[http/1.1]}{0.0.0.0:18999} 
+INFO   [23:50:00.483] [main] o.e.j.s.Server -  Started @13683ms 

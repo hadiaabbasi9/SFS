@@ -1,0 +1,23 @@
+.form-control
+{
+	border-radius:7px;
+	border-left:2px solid #c8f7c5;
+	border-right:2px solid #c8f7c5;
+	border-top:2px solid #c8f7c5;
+	border-bottom:2px solid #c8f7c5;
+	margin-top: -1px;
+	
+}
+
+input[type=text]:focus{
+  box-shadow: 0 0 5px rgba(123, 239, 178, 1);
+  padding: 3px 0px 3px 3px;
+  margin: 5px 1px 3px 0px;
+  border: 1px solid rgba(123, 239, 178, 1);
+
+
+}
+#cnicc
+{
+	color:white;
+}
